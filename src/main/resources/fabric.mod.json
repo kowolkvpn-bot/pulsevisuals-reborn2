@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "pulsevisuals-reborn",
+  "version": "${version}",
+  "name": "PulseVisuals Reborn",
+  "description": "Клиентский визуальный мод для PvP.",
+  "authors": ["YourName"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.yourname.pulsevisuals.PulseVisualsRebornClient"]
+  },
+  "mixins": ["pulsevisuals.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
