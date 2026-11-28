@@ -3,5 +3,7 @@
   "package": "com.yourname.pulsevisuals.mixin",
   "compatibilityLevel": "JAVA_21",
   "client": [],
-  "injectors": { "defaultRequire": 1 }
+  "injectors": {
+    "defaultRequire": 1
+  }
 }
